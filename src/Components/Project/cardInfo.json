@@ -12,28 +12,28 @@
      {
         "title": "Real-Time Chat Application",
         "img": "https://cdn.dribbble.com/userupload/9916146/file/original-57a119e727770edfd9f221aa99f41dcb.jpg?resize=2048x1266",
-        "beforeContent": "A real-time messaging application built with the MERN stack and Socket.IO. It supports one-to-one and group conversations, user authentication, instant message delivery, notifications, and media sharing.",
+        "beforeContent": "A MERN and Socket.IO chat app supporting 1-to-1 and group messaging, authentication, instant notifications, and media sharing.",
         "afterContent": "React JS, Node JS, Express JS, MongoDB, Socket.IO, Redux Toolkit",
         "link": "https://github.com/faiz12457/ChatApp-Frontend"
     },
     {
         "title": "AI Resume Tailoring Assistant",
         "img": "https://www.resumecraft.net/assets/landing/feature_1.jpg",
-        "beforeContent": "An AI-powered Claude Skill that tailors resumes according to specific job descriptions. It analyzes job requirements, identifies relevant skills, and improves resume content while preserving the candidate's actual experience and qualifications.",
+        "beforeContent": "An AI-powered Claude Skill that analyzes job descriptions and tailors resume content to highlight relevant skills while keeping facts intact.",
         "afterContent": "Claude AI, Prompt Engineering, Claude Skills, Markdown",
         "link": "https://github.com/faiz12457/resume-tailoring-assistant"
     },
     {
         "title": "AnimeKinator - Character Guessing System",
         "img": "https://img.itch.zone/aW1nLzIzOTM1MTUucG5n/original/ZECnq1.png",
-        "beforeContent": "A C++ anime character guessing system that uses a Binary Decision Tree to identify characters based on user-provided traits such as hair color, gender, and anime-related attributes. It uses a dataset loaded from CSV files to build the decision tree.",
+        "beforeContent": "A C++ anime character guessing game built with a Binary Decision Tree and CSV dataset that identifies characters from user-answered traits.",
         "afterContent": "C++, Data Structures & Algorithms, Binary Decision Tree, File Handling",
         "link": "https://github.com/faiz12457/Dsa-Project"
     },
     {
         "title": "Cafeteria Management System",
         "img": "https://cdn.dribbble.com/userupload/8745616/file/original-545d0cd13a75eb03f817e6a2f89c3183.png?resize=752x&vertical=center",
-        "beforeContent": "A C++ cafeteria management system developed using Object-Oriented Programming. It manages menu items, inventory, customer records, order history, and loyalty points, with CSV-based data persistence.",
+        "beforeContent": "A C++ OOP cafeteria management system for menus, inventory, orders, customer records, and loyalty points with CSV-based data persistence.",
         "afterContent": "C++, OOP, File Handling, CSV",
         "link": "https://github.com/faiz12457/Cafeteria-Management-System"
     },
